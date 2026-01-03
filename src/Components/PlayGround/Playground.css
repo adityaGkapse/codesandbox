@@ -1,0 +1,102 @@
+  
+  /* Tree Styles */
+  .tree {
+    max-width: 700px;
+    margin: 40px auto;
+  }
+  
+  .card {
+    background-color: #1a1d24;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    border: 1px solid #2a2d33;
+    overflow: hidden;
+  }
+  
+  .node {
+    display: flex;
+    align-items: center;
+    padding: 16px 20px;
+    cursor: pointer;
+    position: relative;
+    transition: background 0.3s ease;
+  }
+  
+  .node:hover {
+    background-color: #20232b;
+  }
+  
+  .arrow-btn {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #ccc;
+    transition: transform 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    padding: 0;
+    margin-right: 8px;
+    user-select: none;
+  }
+  
+  .arrow-btn.invisible {
+    visibility: hidden;
+  }
+  
+  .title {
+    font-weight: 600;
+    font-size: 16px;
+  }
+  
+  .info {
+    margin-left: auto;
+    font-size: 12px;
+    color: #888;
+  }
+  
+  .children {
+    display: none;
+    padding-left: 30px;
+    border-left: 2px solid #333;
+    background-color: #13151b;
+  }
+  
+  .children.show {
+    display: block;
+  }
+  
+  .leaf {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    font-size: 14px;
+    border-top: 1px solid #2c2f36;
+  }
+  
+  .leaf .play-icon {
+    margin-right: 10px;
+    color: #1e90ff;
+    font-size: 14px;
+  }
+  
+  .leaf .leaf-title {
+    flex-grow: 1;
+  }
+  
+  .duration {
+    color: #888;
+    font-size: 12px;
+    margin-left: 12px;
+  }
+  
+  .sample {
+    background: #1e90ff;
+    color: white;
+    font-size: 10px;
+    padding: 2px 6px;
+    margin-left: 10px;
+    border-radius: 3px;
+  }
+  

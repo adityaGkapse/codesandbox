@@ -1,0 +1,122 @@
+/* ReviewsSection.css */
+
+/* Review Section Container */
+.review-section {
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+  }
+  
+  .review-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  /* List of reviews */
+  .review-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  /* Single review wrapper */
+  .review-wrapper {
+    width: 30%;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  /* Review card styles */
+  .review-card {
+    background-color: #222;
+    border-radius: 20px;
+    padding: 20px;
+    position: relative;
+    text-align: left;
+  }
+  
+  /* Star ratings */
+  .review-card .stars {
+    color: gold;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+  }
+  
+  .review-card p {
+    margin: 0;
+  }
+  
+  /* Bubble tail below review card */
+  .bubble-tail {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 30px;
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 10px solid #222;
+  }
+  
+  /* Reviewer info container */
+  .reviewer {
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+  }
+  
+  /* Reviewer avatar */
+  .reviewer img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+  }
+  
+  /* Reviewer text info */
+  .reviewer .info {
+    text-align: left;
+  }
+  
+  .reviewer .info strong {
+    display: block;
+    font-weight: bold;
+    color: #fff;
+  }
+  
+  .reviewer .info span {
+    font-size: 0.85rem;
+    color: #bbb;
+  }
+  
+  .reviewer .info a {
+    color: #4da3ff;
+    text-decoration: none;
+  }
+  
+  /* Show More Button */
+  #showMoreBtn {
+    margin-top: 60px;
+    padding: 10px 20px;
+    background-color: #4da3ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  #showMoreBtn:hover {
+    background-color: #2d85d3;
+  }
+  
+  .show-more {
+    margin-top: 30px;
+  }
+  
+  
